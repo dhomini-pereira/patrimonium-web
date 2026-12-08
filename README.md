@@ -20,8 +20,7 @@ Para abrir no iPhone sem publicar o site:
 
 1. Conecte o computador e o iPhone à mesma rede Wi-Fi.
 2. No `.env` da web, configure `VITE_API_URL` e `VITE_SOCKET_URL` com o endereço LAN do computador, por exemplo `http://192.168.1.20:3333`.
-3. No `.env` da API, inclua `http://192.168.1.20:5173` em `CORS_ORIGIN`.
-4. Inicie a API e a web; abra `http://192.168.1.20:5173` no Safari, substituindo o IP pelo endereço do computador.
+3. Inicie a API e a web; abra `http://192.168.1.20:5173` no Safari, substituindo o IP pelo endereço do computador.
 
 O servidor da API já escuta na rede local. O firewall do computador precisa permitir as portas `3333` e `5173`. Use somente em uma rede confiável; essa configuração não publica o site na internet.
 

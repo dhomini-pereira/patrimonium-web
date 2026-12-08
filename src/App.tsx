@@ -1681,8 +1681,10 @@ function RealtimeSync() {
 function RoutedApp() {
   const { user } = useAuth();
   return <BrowserRouter><Routes>
-    <Route path="/entrar" element={<LoginPage />} /><Route path="/cadastro" element={<LoginPage register />} />
-    <Route element={<ProtectedRoute />}><Route element={<AppLayout />}>
+    <Route path="/entrar" element={<LoginPage />} />
+    <Route path="/cadastro" element={<LoginPage register />} />
+    <Route element={<ProtectedRoute />}>
+    <Route element={<AppLayout />}>
       <Route index element={<Navigate to="/inicio" replace />} /><Route path="/inicio" element={<DashboardPage />} />
       <Route path="/transacoes" element={<TransactionsPage />} />
       <Route path="cartoes" element={<CreditCardsPage />} /><Route path="patrimonio" element={<WealthPage />} />
